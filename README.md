@@ -3,7 +3,8 @@
 ## Identitas
 - **Nama** : Andika Veriando Saragih
 - **NIM** : 4243550009
-- **Kelas** : Ilmu Komputer / Pemrograman Mobile
+- **Mata Kuliah** : Pemrograman Mobile
+- **Prodi / Fakultas** : Ilmu Komputer / Fakultas Matematika dan Ilmu Pengetahuan Alam (UNIMED)
 
 ---
 
